@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #da70d6;
+  --btn-color: #6ab26a;
+}
+
+body {
+  background-image:
+    linear-gradient(90deg, rgba(245, 245, 245, 0.3), rgba(245, 245, 245, 0.3)),
+    url(../img/hero\ 2.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.section1 {
+  background-color: rgba(240, 247, 247, 0.863);
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.img1 {
+  padding: 10px;
+  transition: all 2s ease-in;
+}
+
+.img1:hover {
+  background-color: rgba(247, 229, 67, 0.699);
+  margin-left: 50px;
+}
+
+a {
+  text-decoration: none;
+  padding-right: 30px;
+  color: black;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  cursor: progress;
+  transition: all 2s ease-in;
+}
+
+a:hover {
+  color: rgb(245, 69, 69);
+  margin-right: 50px;
+}
+
+nav {
+  padding-top: 15px;
+}
+
+.section2 {
+  background-color: rgba(243, 229, 224, 0.514);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.div2 {
+  /* padding-top: 200px; */
+}
+
+.flower {
+  font-size: 85px;
+  transition: all 2s ease-in;
+}
+
+.flower:hover {
+  margin-right: 50px;
+  color: palevioletred;
+}
+
+.london {
+  font-size: 15px;
+  transition: all 2s ease-in;
+}
+
+.london:hover {
+  color: red;
+  margin-top: 50px;
+}
+
+.section3 {
+  display: flex;
+}
+
+.img2 {
+  width: 100%;
+}
+
+.section4 {
+  display: flex;
+}
+
+.div4 {
+  background-color: rgba(252, 248, 248, 0.568);
+  text-align: center;
+  width: 100%;
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  transition: all 0.9s ease-in;
+}
+
+.div4:hover {
+  background-color: rgb(238, 118, 218);
+}
+
+.img3 {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+}
+
+.p1 {
+  font-size: 25px;
+  transition: all 2s ease-in;
+}
+
+.p1:hover {
+  color: white;
+  margin-left: 50px;
+}
+
+.p2 {
+  padding-top: 5px;
+  transition: all 2s ease-in;
+}
+
+.p2:hover {
+  color: white;
+  margin-left: 50px;
+}
+
+.div5 {
+  background-color: rgba(215, 248, 248, 0.664);
+  text-align: center;
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  transition: all 0.7s ease-in;
+}
+
+.div5:hover {
+  background-color: rgb(238, 168, 64);
+}
+
+.div6 {
+  background-repeat: no-repeat;
+  text-align: center;
+}
+
+.img4 {
+  width: 100%;
+}
+
+.section6 {
+  background-color: palevioletred;
+  text-align: center;
+}
+
+.section6:hover {
+  background-color: rgb(72, 142, 233);
+}
+
+.section7 {
+  background-color: rgba(165, 42, 42, 0.87);
+  padding: 10px;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+}
+
+.div7 {
+  color: white;
+  padding-top: 20px;
+}
+
+.div8 {
+  padding-top: 10px;
+}
+
+.div9 {
+  color: white;
+  padding-top: 10px;
+}
+
+.img5 {
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 30px;
+  transition: all 2s ease-in;
+}
+
+.img5:hover {
+  background-color: rgb(240, 29, 29);
+  margin-left: 50px;
+}
+
+img {
+  vertical-align: middle;
+}
+
+.menu {
+  background-color: red;
+  padding: 10px;
+  border-radius: 10px;
+  width: fit-content;
+  position: absolute;
+  right: 10px;
+  z-index: 1;
+  top: 10px;
+  font-size: 13px;
+  color: white;
+  display: none;
+}
+
+.h1e {
+  color: var(--btn-color);
+}
+
+@media (max-width: 600px) {
+  .section1 {
+    flex-direction: column;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  nav {
+    background-color: teal;
+    border-radius: 20px;
+    display: none;
+  }
+
+  nav a {
+    display: block;
+    color: white;
+    padding: 20px;
+  }
+
+  .img1 {
+    width: 150px;
+  }
+}
+
+@media (max-width: 400px) {
+  .section4,
+  .section3 {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 300px) {
+  .flower {
+    font-size: 26px;
+  }
+
+  .london {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section2 {
+    height: 100%;
+  }
+  .p1 {
+    font-size: 16px;
+  }
+
+  .flower {
+    font-size: 56px;
+  }
+
+  .img5{
+    width: 120px
+  }
+}
